@@ -1,0 +1,12 @@
+BAO CAO KIEM THU – QUAN LY CA BAN HANG PWA
+
+Da thuc hien:
+1. Kiem tra cu phap JavaScript bang node --check: dat.
+2. Kiem tra tham chieu ID HTML duoc app.js truy cap: khong co ID tinh nao bi thieu.
+3. Kiem thu mo phong: khoi tao ung dung, bam tang giam cac bo dem, tinh doanh thu, tinh ton kho, mo bang tong ket, huy ket thuc, xac nhan ket thuc, dua ca vao lich su va tao ca moi: dat.
+4. Kiem tra ghi doc ban du lieu trong mo phong localStorage: dat.
+
+Chua the xac nhan:
+- Chua kiem thu truc tiep tren iPhone/Safari cua nguoi dung.
+- Chua kiem thu co che IndexedDB va Service Worker trong moi truong HTTPS that; can cai dat PWA tu dia chi HTTPS va thu dong/mo lai tren iPhone.
+- Ket qua kiem thu mo phong khong thay the kiem thu thiet bi that.

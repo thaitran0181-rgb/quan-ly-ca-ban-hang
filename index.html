@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17365d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Quản lý ca">
+  <meta name="description" content="Ứng dụng quản lý ca bán hàng chạy ngoại tuyến, lưu dữ liệu cục bộ trên iPhone.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <title>Quản lý ca bán hàng</title>
+  <style>
+    :root{--navy:#17365d;--navy2:#214a78;--blue:#eaf2f8;--green:#167a45;--green-bg:#e8f5ed;--red:#b42318;--red-bg:#fff0ef;--ink:#17212b;--muted:#667085;--line:#e5e9ef;--bg:#f3f6fa;--amber:#9a6700;--amber-bg:#fff8e8;--shadow:0 5px 20px rgba(17,39,66,.07)}
+    *{box-sizing:border-box}html{background:var(--bg);scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:env(safe-area-inset-top) 12px calc(28px + env(safe-area-inset-bottom));-webkit-tap-highlight-color:transparent}button,input{font:inherit}main{max-width:720px;margin:auto}.top{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:20px 17px 17px;border-radius:0 0 20px 20px;margin:0 -12px 13px;box-shadow:var(--shadow)}.top h1{font-size:21px;line-height:1.2;margin:0 0 6px}.top p{font-size:12px;line-height:1.45;color:#dbe7f3;margin:0}.topline{display:flex;align-items:center;justify-content:space-between;gap:10px}.status{font-size:11px;font-weight:700;color:#dbe7f3;text-align:right}.status.warn{color:#ffe0a3}.status.error{color:#ffb4ad}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:11px 0;box-shadow:var(--shadow)}.section-title{font-size:15px;font-weight:850;margin:0 0 12px}.row{display:flex;align-items:center;justify-content:space-between;gap:9px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.stat{background:var(--blue);padding:11px;border-radius:12px;min-width:0}.stat small{display:block;color:var(--muted);font-size:10px;font-weight:750;letter-spacing:.03em;margin-bottom:5px}.stat strong{display:block;font-size:20px;line-height:1.2;font-weight:850;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.counter{border:1px solid var(--line);border-radius:13px;padding:11px;margin:9px 0}.counter-title{font-size:14px;font-weight:800}.count{font-size:26px;font-weight:900;font-variant-numeric:tabular-nums}.counter-sub{font-size:11px;color:var(--muted);margin-top:3px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:9px}button{border:0;border-radius:11px;min-height:45px;padding:10px 12px;font-size:14px;font-weight:800;cursor:pointer;touch-action:manipulation;transition:transform .06s ease,opacity .15s}button:active{transform:scale(.985)}button:disabled{opacity:.45;cursor:not-allowed}.plus{background:var(--green-bg);color:var(--green)}.minus{background:var(--red-bg);color:var(--red)}.primary{background:var(--navy);color:white}.secondary{background:#edf1f5;color:#344054}.danger{background:var(--red-bg);color:var(--red)}label{display:block;color:var(--muted);font-size:12px;font-weight:650}input{width:100%;min-width:0;margin-top:5px;padding:11px 10px;border:1px solid #cfd6df;border-radius:10px;font-size:16px;background:#fff;color:var(--ink);min-height:43px}input:focus{outline:3px solid #dceafa;border-color:#6486ac}.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.detail{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.detail:last-child{border:0}.detail b{text-align:right;font-variant-numeric:tabular-nums}.total{background:#edf6ef;border-radius:12px;padding:12px;margin-top:10px}.total-label{font-size:10px;font-weight:800;color:var(--muted);letter-spacing:.04em}.big{font-size:24px;font-weight:900;color:var(--green);margin-top:3px}.pill{font-size:10px;background:var(--green-bg);color:var(--green);border-radius:20px;padding:5px 8px;font-weight:850;white-space:nowrap}.note{font-size:11px;line-height:1.5;color:var(--muted)}.warning{background:var(--amber-bg);border:1px solid #f0dcaa;border-radius:11px;padding:10px;color:#654b12}.notice{border-radius:11px;padding:10px;margin:9px 0;font-size:12px;line-height:1.45}.notice.info{background:var(--blue);color:#274765}.notice.warn{background:var(--amber-bg);color:#654b12;border:1px solid #f0dcaa}.history{border:1px solid var(--line);border-radius:12px;padding:12px;margin:9px 0}.history-meta{font-size:11px;color:var(--muted);line-height:1.5;margin:5px 0 9px}.history-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}.history-actions button{min-height:36px;font-size:12px;padding:7px 10px}.empty{background:#f8fafc;border-radius:10px;padding:16px;text-align:center;color:var(--muted);font-size:12px}.wide{width:100%;margin-top:8px}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.bar{height:1px;background:var(--line);margin:13px 0}.delta{font-size:11px;color:var(--muted)}.modal-backdrop{position:fixed;inset:0;background:rgba(13,25,40,.62);display:flex;align-items:flex-end;justify-content:center;padding:12px 12px calc(12px + env(safe-area-inset-bottom));z-index:20;overflow:auto}.modal-backdrop[hidden]{display:none}.modal{width:100%;max-width:650px;max-height:92dvh;overflow:auto;background:white;border-radius:20px;padding:17px;box-shadow:0 18px 60px #0004}.modal h2{margin:0 0 4px;font-size:19px}.modal-sub{font-size:12px;color:var(--muted);margin:0 0 13px}.summary-section{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:11px;margin:9px 0}.summary-section h3{font-size:12px;margin:0 0 7px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.modal-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:13px}.modal-actions button{min-height:48px}.footer-note{text-align:center;font-size:10px;line-height:1.5;color:var(--muted);padding:8px 10px}.hide{display:none!important}@media(min-width:600px){body{padding-left:18px;padding-right:18px}.top{margin-left:-18px;margin-right:-18px;padding-left:22px;padding-right:22px}.modal-backdrop{align-items:center}.modal{max-height:88dvh}}@media(max-width:360px){.card{padding:11px}.stat strong{font-size:18px}.top h1{font-size:19px}.count{font-size:23px}}
+  </style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <div class="topline"><h1>Quản lý ca bán hàng</h1><span class="status" id="saveStatus">Đang khởi động…</span></div>
+    <p>Chạy ngoại tuyến · Lưu cục bộ trên iPhone · Có lịch sử và sao lưu</p>
+  </header>
+
+  <div id="storageNotice" class="notice info">Đang kiểm tra khả năng lưu dữ liệu trên thiết bị…</div>
+
+  <section class="card">
+    <div class="row"><h2 class="section-title">Ca đang hoạt động</h2><span class="pill">ĐANG MỞ</span></div>
+    <div class="fields">
+      <div><label for="shiftDate">Ngày của ca</label><input id="shiftDate" type="date"></div>
+      <div><label for="shiftName">Tên ca</label><input id="shiftName" type="text" placeholder="Ví dụ: Ca sáng"></div>
+    </div>
+    <div class="grid" style="margin-top:11px">
+      <div class="stat"><small>HÀNG CÒN</small><strong id="stockLeft">0</strong></div>
+      <div class="stat"><small>TỔNG HÀNG XUẤT</small><strong id="stockOut">0</strong></div>
+      <div class="stat"><small>TỔNG DOANH THU</small><strong id="revenue">0đ</strong></div>
+      <div class="stat"><small>TIỀN MẶT CUỐI CA</small><strong id="cashEnd">0đ</strong></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 class="section-title">Bán hàng</h2>
+    <div class="counter"><div class="row"><div><div class="counter-title">Bán – tiền mặt</div><div class="counter-sub" id="cashPrice"></div></div><div class="count" id="cashSales">0</div></div><div class="actions"><button class="minus" data-counter="cashSales" data-delta="-1">−1</button><button class="plus" data-counter="cashSales" data-delta="1">+1</button></div></div>
+    <div class="counter"><div class="row"><div><div class="counter-title">Bán – chuyển khoản</div><div class="counter-sub" id="transferPrice"></div></div><div class="count" id="transferSales">0</div></div><div class="actions"><button class="minus" data-counter="transferSales" data-delta="-1">−1</button><button class="plus" data-counter="transferSales" data-delta="1">+1</button></div></div>
+  </section>
+
+  <section class="card">
+    <h2 class="section-title">Hàng tặng</h2>
+    <p class="note">Hàng tặng không tính doanh thu nhưng vẫn trừ kho. Ghi nhận theo phương thức thanh toán của đơn khách.</p>
+    <div class="counter"><div class="row"><div class="counter-title">Tặng – đơn tiền mặt</div><div class="count" id="cashGifts">0</div></div><div class="actions"><button class="minus" data-counter="cashGifts" data-delta="-1">−1</button><button class="plus" data-counter="cashGifts" data-delta="1">+1</button></div></div>
+    <div class="counter"><div class="row"><div class="counter-title">Tặng – đơn chuyển khoản</div><div class="count" id="transferGifts">0</div></div><div class="actions"><button class="minus" data-counter="transferGifts" data-delta="-1">−1</button><button class="plus" data-counter="transferGifts" data-delta="1">+1</button></div></div>
+  </section>
+
+  <section class="card">
+    <h2 class="section-title">Tổng kết ca hiện tại</h2>
+    <div class="detail"><span>Đơn bán tiền mặt</span><b id="sCashSales">0</b></div>
+    <div class="detail"><span>Đơn bán chuyển khoản</span><b id="sTransferSales">0</b></div>
+    <div class="detail"><span>Tổng đơn có thu tiền</span><b id="sPaid">0</b></div>
+    <div class="detail"><span>Hàng tặng tiền mặt</span><b id="sCashGifts">0</b></div>
+    <div class="detail"><span>Hàng tặng chuyển khoản</span><b id="sTransferGifts">0</b></div>
+    <div class="detail"><span>Tổng hàng tặng</span><b id="sGifts">0</b></div>
+    <div class="detail"><span>Doanh thu tiền mặt</span><b id="sCashRevenue">0đ</b></div>
+    <div class="detail"><span>Doanh thu chuyển khoản</span><b id="sTransferRevenue">0đ</b></div>
+    <div class="total"><div class="total-label">TỔNG DOANH THU</div><div class="big" id="sRevenue">0đ</div></div>
+    <p class="note" id="stockWarning">Hàng tồn = hàng đầu ca − hàng bán − hàng tặng.</p>
+  </section>
+
+  <section class="card">
+    <h2 class="section-title">Cài đặt đầu ca</h2>
+    <div class="fields">
+      <div><label for="openingStock">Hàng đầu ca</label><input id="openingStock" type="number" min="0" step="1" inputmode="numeric"></div>
+      <div><label for="unitPrice">Giá mỗi đơn (đ)</label><input id="unitPrice" type="number" min="0" step="500" inputmode="numeric"></div>
+      <div><label for="openingCash">Tiền mặt đầu ca (đ)</label><input id="openingCash" type="number" min="0" step="1000" inputmode="numeric"></div>
+    </div>
+    <button id="saveSettings" class="secondary wide">Lưu cài đặt</button>
+  </section>
+
+  <section class="card">
+    <h2 class="section-title">Kết thúc ca</h2>
+    <p class="note">Khi bấm nút, ứng dụng sẽ mở bảng tổng kết đầy đủ để bạn kiểm tra. Ca chỉ được lưu vào lịch sử và chuyển sang ca mới sau khi bạn xác nhận ở bảng đó.</p>
+    <button id="closeShift" class="primary wide">Xem tổng kết & kết thúc ca</button>
+  </section>
+
+  <section class="card">
+    <div class="row"><h2 class="section-title">Lịch sử và đối chiếu ngày</h2><span class="pill" id="historyCount">0 CA</span></div>
+    <label for="historyFilter">Lọc lịch sử theo ngày</label><input type="date" id="historyFilter">
+    <div id="historyList"></div>
+    <div class="bar"></div>
+    <h3 class="section-title">So sánh hai ngày</h3>
+    <div class="fields"><div><label for="compareA">Ngày thứ nhất</label><input type="date" id="compareA"></div><div><label for="compareB">Ngày thứ hai</label><input type="date" id="compareB"></div></div>
+    <button id="compareBtn" class="secondary wide">Đối chiếu hai ngày</button>
+    <div id="compareResult"></div>
+  </section>
+
+  <section class="card">
+    <h2 class="section-title">Sao lưu và khôi phục</h2>
+    <p class="note">Sao lưu sẽ tải toàn bộ ca đang mở và lịch sử thành file JSON. Nên lưu file vào ứng dụng Tệp trên iPhone sau mỗi ngày. Khôi phục sẽ thay dữ liệu hiện tại sau khi xác nhận.</p>
+    <button id="backupBtn" class="primary wide">Tạo bản sao lưu JSON</button>
+    <button id="csvBtn" class="secondary wide">Xuất toàn bộ lịch sử CSV</button>
+    <label for="restoreFile" style="margin-top:13px">Chọn file sao lưu JSON</label><input id="restoreFile" type="file" accept=".json,application/json">
+    <button id="restoreBtn" class="secondary wide">Khôi phục từ JSON</button>
+    <p class="warning note" style="margin-top:12px">Dữ liệu được lưu trên thiết bị, không gửi lên máy chủ. Việc xóa dữ liệu trang web, gỡ dữ liệu trình duyệt hoặc thay thiết bị vẫn có thể làm mất dữ liệu. Bản sao lưu JSON là lớp bảo vệ quan trọng.</p>
+  </section>
+  <p class="footer-note">Phiên bản PWA cục bộ · Không đăng nhập · Không đồng bộ đám mây · Có thể dùng ngoại tuyến sau khi cài đặt</p>
+</main>
+
+<div class="modal-backdrop" id="summaryModal" hidden>
+  <section class="modal" role="dialog" aria-modal="true" aria-labelledby="summaryTitle">
+    <div class="row"><h2 id="summaryTitle">Tổng kết ca bán hàng</h2><span class="pill">KIỂM TRA TRƯỚC KHI LƯU</span></div>
+    <p class="modal-sub" id="summaryMeta"></p>
+    <div id="summaryContent"></div>
+    <div class="modal-actions"><button id="cancelClose" class="secondary">Quay lại chỉnh sửa</button><button id="confirmClose" class="primary">Lưu ca & mở ca mới</button></div>
+  </section>
+</div>
+
+<script src="./app.js" defer></script>
+</body>
+</html>
